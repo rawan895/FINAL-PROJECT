@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.OrganizationController"
+            prefHeight="500" prefWidth="700">
+
+    <children>
+
+        <Label text="ORGANIZATION MANAGEMENT"
+               layoutX="200" layoutY="20"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+
+        <!-- TABLE -->
+        <TableView fx:id="orgTable"
+                   layoutX="20" layoutY="70"
+                   prefHeight="300" prefWidth="650">
+
+            <columns>
+                <TableColumn fx:id="idCol" text="ID"/>
+                <TableColumn fx:id="nameCol" text="Name"/>
+                <TableColumn fx:id="typeCol" text="Type"/>
+                <TableColumn fx:id="contactCol" text="Contact"/>
+            </columns>
+        </TableView>
+
+        <!-- INPUTS -->
+        <TextField fx:id="nameField" layoutX="20" layoutY="390" promptText="Name"/>
+        <TextField fx:id="typeField" layoutX="180" layoutY="390" promptText="Type"/>
+        <TextField fx:id="contactField" layoutX="340" layoutY="390" promptText="Contact Info"/>
+
+        <!-- BUTTONS -->
+        <Button text="Add"
+                layoutX="520" layoutY="390"
+                onAction="#addOrg"/>
+
+        <Button text="Update"
+                layoutX="580" layoutY="390"
+                onAction="#updateOrg"/>
+        <Button text="Delete"
+                layoutX="650" layoutY="390"
+                onAction="#deleteOrg"/>
+
+    </children>
+
+</AnchorPane>
+
+
+
+
+
+
+
+
+
+

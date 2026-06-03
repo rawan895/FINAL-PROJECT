@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500" prefWidth="700" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.CoordinatorDashboardController">
+
+    <children>
+
+        <Label layoutX="112.0" layoutY="14.0" style="-fx-font-size: 24px; -fx-font-weight: bold;" text="COORDINATOR DASHBOARD" />
+
+        <Label layoutX="50" layoutY="100" text="Total Families:" />
+
+        <Label fx:id="totalFamiliesLabel" layoutX="200" layoutY="100" />
+
+        <Label layoutX="50" layoutY="150" text="Served Families:" />
+
+        <Label fx:id="servedFamiliesLabel" layoutX="200" layoutY="150" />
+
+        <Label layoutX="50" layoutY="200" text="Not Served:" />
+
+        <Label fx:id="notServedFamiliesLabel" layoutX="200" layoutY="200" />
+        
+        <Button text="Profile"
+                layoutX="50"
+                layoutY="300"
+                onAction="#openProfile"/>
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuItem?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AdminDashboardController"
+            prefHeight="500" prefWidth="700">
+
+    <children>
+
+        <MenuBar layoutX="0" layoutY="0" prefWidth="700">
+
+            <Menu text="File">
+                <MenuItem text="Exit" onAction="#exitApp"/>
+            </Menu>
+            <Menu text="Format">
+                <MenuItem text="Font Size"/>
+                <MenuItem text="Font Family"/>
+                <MenuItem text="Dark Mode"/>
+            </Menu>
+
+            <Menu text="Help">
+                <MenuItem text="About" onAction="#aboutApp"/>
+            </Menu>
+
+        </MenuBar>
+
+        <Label layoutX="220" layoutY="50"
+               text="ADMIN DASHBOARD"
+               style="-fx-font-size: 28px; -fx-font-weight: bold;" />
+
+        <Label text="Users:" layoutX="50" layoutY="100"/>
+        <Label fx:id="usersCount" layoutX="180" layoutY="100"/>
+        <Label text="Organizations:" layoutX="50" layoutY="130"/>
+        <Label fx:id="orgCount" layoutX="180" layoutY="130"/>
+
+        <Label text="Families:" layoutX="50" layoutY="160"/>
+        <Label fx:id="familiesCount" layoutX="180" layoutY="160"/>
+
+        <Label text="Served:" layoutX="50" layoutY="190"/>
+        <Label fx:id="servedCount" layoutX="180" layoutY="190"/>
+
+        <Label text="Not Served:" layoutX="50" layoutY="220"/>
+        <Label fx:id="notServedCount" layoutX="180" layoutY="220"/>
+
+    </children>
+
+</AnchorPane>

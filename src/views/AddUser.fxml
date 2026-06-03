@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AddUserController"
+            prefHeight="500" prefWidth="600">
+
+    <children>
+
+        <Label layoutX="220" layoutY="20"
+               text="ADD USER"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+        <!-- Full Name -->
+        <Label layoutX="50" layoutY="80" text="Full Name:"/>
+        <TextField fx:id="fullNameField" layoutX="180" layoutY="75" prefWidth="300"/>
+
+        <!-- Username -->
+        <Label layoutX="50" layoutY="130" text="Username:"/>
+        <TextField fx:id="usernameField" layoutX="180" layoutY="125" prefWidth="300"/>
+
+        <!-- Password -->
+        <Label layoutX="50" layoutY="180" text="Password:"/>
+        <PasswordField fx:id="passwordField" layoutX="180" layoutY="175" prefWidth="300"/>
+
+        <!-- Email -->
+        <Label layoutX="50" layoutY="230" text="Email:"/>
+        <TextField fx:id="emailField" layoutX="180" layoutY="225" prefWidth="300"/>
+
+        <!-- Role -->
+        <Label layoutX="50" layoutY="280" text="Role:"/>
+        <ComboBox fx:id="roleCombo" layoutX="180" layoutY="275" prefWidth="300"/>
+
+        <!-- Organization ID -->
+        <Label layoutX="50" layoutY="330" text="Organization ID:"/>
+        <TextField fx:id="orgIdField" layoutX="180" layoutY="325" prefWidth="300"/>
+
+        <!-- Button -->
+        <Button text="Save User"
+                layoutX="230" layoutY="390"
+                prefWidth="120"
+                onAction="#saveUser"/>
+
+    </children>
+
+</AnchorPane>

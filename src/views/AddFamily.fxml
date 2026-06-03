@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.AddFamilyController"
+            prefHeight="400" prefWidth="600">
+
+    <children>
+
+        <Label text="ADD FAMILY"
+               layoutX="220" layoutY="20"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+        <Label text="Name:" layoutX="50" layoutY="100"/>
+        <TextField fx:id="nameField" layoutX="180" layoutY="95"/>
+
+        <Label text="National ID:" layoutX="50" layoutY="150"/>
+        <TextField fx:id="nationalIdField" layoutX="180" layoutY="145"/>
+
+        <Label text="Vulnerability:" layoutX="50" layoutY="200"/>
+        <ComboBox fx:id="vulnerabilityCombo" layoutX="180" layoutY="195"/>
+
+        <Button text="Save"
+                layoutX="220" layoutY="270"
+                onAction="#saveFamily"/>
+
+    </children>
+
+</AnchorPane>
